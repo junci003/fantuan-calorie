@@ -1,0 +1,27 @@
+{
+  "name": "fantuan-calorie",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "饭团卡路里 — 本地优先的中餐卡路里记录 PWA，小猫陪你把饭记明白。",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "fetch:models": "node scripts/fetch-models.mjs",
+    "fetch:fixtures": "node scripts/fetch-fixtures.mjs",
+    "build:labels": "node scripts/build-label-embeddings.mjs",
+    "benchmark": "node scripts/benchmark-vision.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "qa:screens": "node scripts/qa-screens.mjs",
+    "test:e2e": "playwright test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@playwright/test": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

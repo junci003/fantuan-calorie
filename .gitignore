@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.model-cache/
+test-results/
+playwright-report/
+qa/fixtures/
+qa/screenshots/
+qa/vision-benchmark*.json
+*.log
+.DS_Store
+Thumbs.db
